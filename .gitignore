@@ -11,3 +11,6 @@ snake_game
 .vscode/
 .idea/
 *.DS_Store
+
+#Local save / runtime data
+data/*.dat
