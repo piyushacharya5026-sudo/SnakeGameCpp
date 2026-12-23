@@ -1,0 +1,13 @@
+# Build outputs & binaries
+build/
+snake_game
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Editor / IDE temp files
+.vscode/
+.idea/
+*.DS_Store
