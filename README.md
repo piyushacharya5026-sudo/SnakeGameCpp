@@ -24,3 +24,17 @@ sudo dnf install -y gcc-c++ raylib-devel
 g++ -std=c++17 -Wall -Wextra src/main.cpp src/Snake.cpp src/PlayerManager.cpp -o snake_game -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
 ./snake_game
 ```
+### macOS (Homebrew)
+```bash
+brew install raylib
+g++ -std=c++17 -Wall -Wextra src/main.cpp src/Snake.cpp src/PlayerManager.cpp -o snake_game \
+  -I$(brew --prefix raylib)/include -L$(brew --prefix raylib)/lib \
+  -lraylib -framework OpenGL -framework Cocoa -framework IOKit -framework CoreVideo
+./snake_game
+```
+
+### PowerShell
+```
+g++ -std=c++17 -Wall -Wextra src/main.cpp src/Snake.cpp src/PlayerManager.cpp -o snake_game.exe -lraylib -lopengl32 -lgdi32 -lwinmm
+.\snake_game.exe
+```
